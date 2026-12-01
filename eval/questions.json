@@ -1,0 +1,22 @@
+[
+  {"question": "How many parallel attention heads does the model use?", "pages": [5], "answer": "8"},
+  {"question": "Which optimizer was used to train the Transformer?", "pages": [7], "answer": "Adam"},
+  {"question": "What BLEU score does the big Transformer get on WMT 2014 English-to-German?", "pages": [1, 8], "answer": "28.4"},
+  {"question": "What BLEU score was achieved on the English-to-French translation task?", "pages": [1, 8], "answer": "41.8"},
+  {"question": "What hardware was the model trained on?", "pages": [7], "answer": "8 NVIDIA P100 GPUs"},
+  {"question": "How long did it take to train the base models?", "pages": [7], "answer": "12 hours"},
+  {"question": "What is the dimensionality of the model's outputs and embeddings?", "pages": [3], "answer": "512"},
+  {"question": "How many identical layers are stacked in the encoder?", "pages": [3], "answer": "6"},
+  {"question": "How many warmup steps were used in the learning rate schedule?", "pages": [7], "answer": "4000"},
+  {"question": "What dropout rate was applied in the base model?", "pages": [8], "answer": "0.1"},
+  {"question": "Why are the dot products divided by the square root of the key dimension?", "pages": [4], "answer": "large values push the softmax into regions with extremely small gradients"},
+  {"question": "How does the model encode the position of tokens in the sequence?", "pages": [6], "answer": "sine and cosine functions of different frequencies"},
+  {"question": "What is the computational complexity per layer of self-attention?", "pages": [6], "answer": "O(n2 · d)"},
+  {"question": "How many sentence pairs are in the English-German training dataset?", "pages": [7], "answer": "4.5 million"},
+  {"question": "What was the size of the shared source-target vocabulary for English-German?", "pages": [7], "answer": "37000"},
+  {"question": "What beam size was used during inference?", "pages": [8], "answer": "4"},
+  {"question": "Which dataset was used for English constituency parsing?", "pages": [9], "answer": "Wall Street Journal"},
+  {"question": "How large was the English-French training set?", "pages": [7], "answer": "36M sentences"},
+  {"question": "What is applied around each sub-layer in the encoder?", "pages": [3], "answer": "residual connection followed by layer normalization"},
+  {"question": "How is the decoder prevented from attending to subsequent positions?", "pages": [3, 5], "answer": "masking"}
+]

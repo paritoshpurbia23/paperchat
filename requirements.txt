@@ -1,0 +1,10 @@
+streamlit>=1.44
+pypdf>=5.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+transformers>=4.40
+torch>=2.2
+numpy>=1.26
+requests>=2.31   # OpenAlex / arXiv search and GLM API calls
+python-dotenv>=1.0   # loads keys from .env
+anthropic>=2.0   # optional - only needed for Claude mode
